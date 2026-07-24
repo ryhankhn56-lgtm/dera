@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dera Cuisine — Premium Dining in Multan. Authentic BBQ, Karahi, Pizzas, Burgers, and Parathas in a luxurious garden setting.">
+  <title>Dera Cuisine — Royal Dining Experience | Multan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-symbol">D</div>
+        <div class="logo-text">DERA <span>CUISINE</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu" class="active">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact & Map</a>
+      </div>
+      <a href="tel:+923005757497" class="btn-gold" onclick="copyAndDial(event, '+923005757497')">Call: +92 300 5757497</a>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Dera Cuisine Garden Setting">
+    </div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="badge-tag">
+            <span>✨</span> Multan's Premier Garden Restaurant
+          </div>
+          <h1>Experience Authentic <br><span class="accent">Pakistani Flavors</span></h1>
+          <p>Savor hand-crafted BBQ, rich Desi Karahi, sizzling Pizzas, and gourmet Burgers in our serene open-air environment.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn-gold">Explore Full Menu</a>
+          </div>
+          <div class="hero-badges-row">
+            <div class="stat-item">
+              <span class="stat-val">4.4 ★</span>
+              <span class="stat-lbl">Google Rating (32 Reviews)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val">1 AM</span>
+              <span class="stat-lbl">Open Daily Till Late</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val">Dine-in / Delivery</span>
+              <span class="stat-lbl">Askari Bypass Multan</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card-preview">
+          <div class="hero-img-box">
+            <img src="images/ambiance.png" alt="Dera Cuisine Luxury Atmosphere">
+          </div>
+          <div class="hero-floating-tag">
+            <div class="tag-icon">🌿</div>
+            <div>
+              <div class="tag-title">Open-Air Ambiance</div>
+              <div class="tag-sub">Best Place to Dine In Multan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Menu Section ===== -->
+  <section class="menu-section section-padding" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-tag">Delicious Options</div>
+        <h2 class="section-title">Our Official <span>Menu & Prices</span></h2>
+        <p class="section-desc">Browse through our menu categories with authentic photos and precise pricing.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="category-tabs" id="catTabs">
+        <button class="cat-btn active" data-filter="all">All Items</button>
+        <button class="cat-btn" data-filter="bbq">Bar B-Q</button>
+        <button class="cat-btn" data-filter="pakistani">Pakistani & Karahi</button>
+        <button class="cat-btn" data-filter="pizza">Pizzas</button>
+        <button class="cat-btn" data-filter="burger">Burgers & Rolls</button>
+        <button class="cat-btn" data-filter="appetizers">Appetizers & Fries</button>
+      </div>
+
+      <!-- Food Items Grid -->
+      <div class="food-grid" id="foodGrid">
+
+        <!-- ===== BAR B-Q ===== -->
+        <div class="food-card" data-category="bbq">
+          <div class="food-img-wrapper">
+            <img src="images/tikka.png" alt="Tikka Boti">
+            <span class="food-badge">Bar B-Q</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Tikka Boti</h3>
+            <p class="food-desc">Succulent chicken tikka pieces charcoal-grilled to perfection with special spices. (6pcs / 12pcs)</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 400 / 850</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="bbq">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80" alt="Malai Boti">
+            <span class="food-badge">Must Try</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Malai Boti</h3>
+            <p class="food-desc">Melt-in-mouth chicken pieces marinated in heavy cream, green cardamom, and mild herbs.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 450 / 950</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="bbq">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Green Boti">
+            <span class="food-badge">Chef Special</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Green Boti / Cheese Boti</h3>
+            <p class="food-desc">Tender chicken skewers seasoned with mint coriander sauce or smothered in melted cheese.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 450 / 950</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="bbq">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80" alt="Reshmi Kabab">
+            <span class="food-badge">Bar B-Q</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Reshmi Kabab</h3>
+            <p class="food-desc">Soft, juicy minced chicken seekh kababs crafted with secret traditional spices (3pcs / 6pcs).</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 450 / 900</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="bbq">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=600&q=80" alt="Cheese Kabab">
+            <span class="food-badge">Special</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Cheese / Makhamali / Green Kabab</h3>
+            <p class="food-desc">Delicate chicken kababs layered with rich cheese or coated in green aromatic herb paste.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 550 / 950</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="bbq">
+          <div class="food-img-wrapper">
+            <img src="images/bbq.png" alt="Dera Special Pizza Kabab">
+            <span class="food-badge">House Signature</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Dera Special Pizza Kabab</h3>
+            <p class="food-desc">Our exclusive signature BBQ item combining loaded pizza toppings with charcoal-grilled kababs.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 550 / 1050</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== PAKISTANI & KARAHI ===== -->
+        <div class="food-card" data-category="pakistani">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80" alt="Chicken Karahi">
+            <span class="food-badge">Bestseller</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Chicken Karahi</h3>
+            <p class="food-desc">Freshly cooked chicken in a wok with ripe tomatoes, green chilies, and hand-ground spices.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 800 / 1400</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="pakistani">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80" alt="Chicken White Karahi">
+            <span class="food-badge">Pakistani</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Chicken White Karahi</h3>
+            <p class="food-desc">Rich and velvety white gravy prepared with fresh cream, yogurt, white pepper, and ginger juliennes.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 800 / 1400</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="pakistani">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80" alt="Desi Karahi Butter">
+            <span class="food-badge">Royal Special</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Dera Special Desi Karahi (with Butter)</h3>
+            <p class="food-desc">Our flagship Desi Chicken Karahi slow-cooked with pure desi ghee & topped with fresh butter.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 1450 / 2400</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="pakistani">
+          <div class="food-img-wrapper">
+            <img src="images/food.png" alt="Chicken Achari Handi">
+            <span class="food-badge">Pakistani</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Chicken Achari Handi</h3>
+            <p class="food-desc">Boneless chicken cooked in clay handi with fiery pickling spices (Achari masala).</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Half / Full</span>
+                <span class="price-amount">Rs. 850 / 1500</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== PIZZAS ===== -->
+        <div class="food-card" data-category="pizza">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="Chicken Tikka Pizza">
+            <span class="food-badge">Pizza</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Chicken Tikka / Fajita Pizza</h3>
+            <p class="food-desc">Topped with spicy chicken tikka chunks, onions, capsicum, mozzarella, and house pizza sauce.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">S / M / L</span>
+                <span class="price-amount">Rs. 450 / 850 / 1250</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80" alt="Dera Cuisine Special Crown Crust">
+            <span class="food-badge">Special Crust</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Dera Special Crown Crust Pizza</h3>
+            <p class="food-desc">Royal crown crust stuffed with juicy kababs & cream cheese, loaded with premium toppings.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Medium / Large</span>
+                <span class="price-amount">Rs. 1150 / 1650</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== BURGERS & ROLLS ===== -->
+        <div class="food-card" data-category="burger">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Zinger Burger">
+            <span class="food-badge">Crispy</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Zinger Burger</h3>
+            <p class="food-desc">Extra crispy fried chicken thigh fillet topped with iceberg lettuce and rich mayo sauce.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Price</span>
+                <span class="price-amount">Rs. 280</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80" alt="BBQ Paratha Roll">
+            <span class="food-badge">Roll'z</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">B.B.Q Paratha / Kababish Paratha</h3>
+            <p class="food-desc">Crispy fried paratha stuffed with smoked BBQ chicken chunks or juicy seekh kababs & garlic sauce.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Price</span>
+                <span class="price-amount">Rs. 350</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== APPETIZERS & FRIES ===== -->
+        <div class="food-card" data-category="appetizers">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80" alt="Chicken Broast">
+            <span class="food-badge">Appetizer</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Chicken Broast (Leg / Chest)</h3>
+            <p class="food-desc">Golden crunchy deep-fried broasted chicken served with fries and signature dip sauce.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Leg / Chest</span>
+                <span class="price-amount">Rs. 330 / 380</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="food-card" data-category="appetizers">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80" alt="Special Pizza Fries">
+            <span class="food-badge">Loaded</span>
+          </div>
+          <div class="food-content">
+            <h3 class="food-title">Special Pizza Fries</h3>
+            <p class="food-desc">Crispy potato fries loaded with pizza sauce, chicken chunks, melted cheese, and olives.</p>
+            <div class="food-price-row">
+              <div class="price-box">
+                <span class="price-label">Full Plate</span>
+                <span class="price-amount">Rs. 450</span>
+              </div>
+              <a href="tel:+923005757497" class="order-btn-sm" onclick="copyAndDial(event, '+923005757497')" title="Order Now">📞</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Banner -->
+      <div class="menu-banner">
+        <div class="banner-text">
+          <h3>Need Custom Catering or Special Family Booking?</h3>
+          <p>We accommodate large parties, family functions, and corporate dinners in our open garden setting.</p>
+          <a href="tel:+923005757497" class="btn-gold">Call +92 300 5757497</a>
+        </div>
+        <div class="banner-img">
+          <img src="images/food.png" alt="Dera Cuisine Feast" style="border-radius: var(--radius-lg);">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Reviews Section ===== -->
+  <section class="section-padding" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-tag">Customer Feedback</div>
+        <h2 class="section-title">What Visitors <span>Say About Us</span></h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"Best place to dine in open location 👌 🙌 👏.. Very Good Environment and Very Cooperative staff and fast Food is So Good!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">MB</div>
+            <div>
+              <div class="reviewer-name">Muhammad Babar Saleem</div>
+              <div class="reviewer-meta">Local Reviewer · Multan</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"Nice 🙂 … Food: 5/5 | Service: 5/5. Excellent place for family dinners with authentic open-air garden vibe."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">AA</div>
+            <div>
+              <div class="reviewer-name">Ahmad Ansari</div>
+              <div class="reviewer-meta">Local Guide · 12 Reviews</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-quote">"Love the open atmosphere, tikka boti, and karahi! A must visit location in Multan Cantt Phase 1."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">SR</div>
+            <div>
+              <div class="reviewer-name">Shahzad Riaz</div>
+              <div class="reviewer-meta">Visitor Review</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Location & Contact ===== -->
+  <section class="section-padding" id="contact" style="background: rgba(12, 12, 16, 0.6);">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card-box">
+          <div class="badge-tag">Visit Dera Cuisine</div>
+          <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 30px;">Address & <span>Contact Info</span></h2>
+
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-content">
+              <h4>Address</h4>
+              <p><a href="https://www.google.com/maps/search/?api=1&query=Dera+Cuisine+Askari+Bypass+Multan" target="_blank" style="color: var(--gold-primary); text-decoration: underline; font-weight: 500;">Askari, Bypass, near Faisal Cottages, opp. Falcon City, Phase 1 Cantt Cottages, Multan, 60000, Pakistan 🗺️</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-content">
+              <h4>Phone Number</h4>
+              <p><a href="tel:+923005757497" onclick="copyAndDial(event, '+923005757497')" style="color: var(--gold-primary); font-weight:700;">+92 300 5757497 📋</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">🕒</div>
+            <div class="info-content">
+              <h4>Hours</h4>
+              <p>Open Daily · Closes 1:00 AM</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">🌐</div>
+            <div class="info-content">
+              <h4>Facebook Page</h4>
+              <p><a href="https://www.facebook.com/DeraCuisineMultan" target="_blank" style="color: var(--gold-primary); font-weight:700;">facebook.com/DeraCuisineMultan</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe 
+            src="https://maps.google.com/maps?q=Dera%20Cuisine%20Askari%20Bypass%20Multan&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+            allowfullscreen="" 
+            loading="lazy"
+            title="Dera Cuisine Multan Location Map">
+          </iframe>
+          <div style="padding: 16px; background: var(--bg-card); text-align: center; border-top: 1px solid var(--border-light);">
+            <a href="https://www.google.com/maps/search/?api=1&query=Dera+Cuisine+Askari+Bypass+Multan" target="_blank" class="btn-gold" style="width: 100%;">
+              🗺️ Open Direct Location on Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <div class="logo-symbol">D</div>
+        <div class="logo-text">DERA <span>CUISINE</span></div>
+      </div>
+      <p style="margin-bottom: 12px;"><a href="https://www.facebook.com/DeraCuisineMultan" target="_blank" style="color: var(--gold-primary); font-weight: 600;">📘 Follow us on Facebook: facebook.com/DeraCuisineMultan</a></p>
+      <p class="footer-copy">© 2026 Dera Cuisine Multan. Authentic Pakistani BBQ, Karahi, Pizza & Fast Food.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Copy to clipboard & launch dialer
+    function copyAndDial(event, number) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(number).then(() => {
+          console.log('Phone number copied to clipboard: ' + number);
+        }).catch(err => {
+          console.log('Copy failed', err);
+        });
+      }
+    }
+
+    // Category Filtering
+    const tabs = document.querySelectorAll('.cat-btn');
+    const cards = document.querySelectorAll('.food-card');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Navbar Scroll
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+</html>
